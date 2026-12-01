@@ -3,120 +3,232 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="M Nagendra Naik — GenAI Engineer portfolio. Exploring intelligent experiences with Generative AI, LLMs, and AI agents." />
-    <meta name="theme-color" content="#08111f" />
+    <meta name="description" content="M Nagendra Naik — GenAI Engineer. Exploring intelligent experiences with Generative AI, LLMs, RAG, and AI agents." />
+    <meta name="theme-color" content="#071426" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://nagendramad.github.io/portfolio/" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%230e7490'/%3E%3Ctext x='20' y='26' text-anchor='middle' font-family='Arial' font-size='16' fill='white'%3EMN%3C/text%3E%3C/svg%3E" />
     <meta property="og:title" content="M Nagendra Naik | GenAI Engineer" />
     <meta property="og:description" content="A curious and creative GenAI-focused engineer building intelligent experiences." />
     <title>M Nagendra Naik | GenAI Engineer</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Manrope:wght@400;500;600;700;800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <div class="noise" aria-hidden="true"></div>
-    <header class="site-header">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="grain" aria-hidden="true"></div>
+
+    <header class="site-header" id="top">
       <a class="brand" href="#top" aria-label="M Nagendra Naik home">
         <span class="brand-mark">MN</span>
-        <span>M. Nagendra Naik</span>
+        <span class="brand-text">M. Nagendra Naik</span>
       </a>
-      <nav class="nav" aria-label="Main navigation">
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#journey">Journey</a>
-      </nav>
-      <a class="header-cta" href="#contact">Let's connect <span>↗</span></a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav">Menu</button>
+      <nav class="nav" aria-label="Main navigation"><a href="#about" data-nav-link>About</a><a href="#services" data-nav-link>Focus</a><a href="#skills" data-nav-link>Skills</a><a href="#work" data-nav-link>Projects</a><a href="#experience" data-nav-link>Experience</a><a href="#contact" data-nav-link>Contact</a></nav>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav">
+        <span class="menu-bars" aria-hidden="true"><i></i><i></i></span>
+        <span class="menu-label">Menu</span>
+      </button>
     </header>
-    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation">
-      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#journey">Journey</a><a href="#contact">Contact</a>
-    </nav>
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation"><a href="#about">About</a><a href="#services">Focus</a><a href="#skills">Skills</a><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
 
-    <main id="top">
+    <main id="main">
       <section class="hero section-wrap">
         <div class="hero-copy">
-          <p class="eyebrow"><span class="status-dot"></span> Available for learning & collaboration</p>
-          <h1>Engineering <em>intelligent</em><br />experiences.</h1>
-          <p class="hero-lede">I’m <strong>M Nagendra Naik</strong>, a curious Computer Science student exploring the edge of Generative AI, LLMs, and AI agents.</p>
+          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Available for learning &amp; collaboration</p>
+          <h1 class="hero-title">M Nagendra<br /><em>Naik.</em></h1>
+          <p class="hero-roles"><span class="role-static" id="typing-role">Aspiring Generative AI Engineer</span></p>
+          <p class="hero-lede">Engineering intelligent experiences with Generative AI, LLMs, and AI agents. I’m a curious Computer Science student learning emerging technologies and applying them to practical problems.</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#projects">Explore projects <span>↘</span></a>
-            <a class="button button-ghost" href="#contact">Start a conversation <span>↗</span></a>
+            <a class="button button-primary" href="#work">View selected work <span aria-hidden="true">↘</span></a>
+            <a class="button button-outline" href="resume.html">Access résumé <span aria-hidden="true">↗</span></a>
           </div>
-          <div class="hero-meta">
-            <span><b>01</b> GenAI Engineer</span>
-            <span><b>02</b> CSE · Class of 2027</span>
-          </div>
+          <ul class="social-row" aria-label="Professional links">
+            <li><a href="https://github.com/nagendramad" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.linkedin.com/in/nagendra-mude-74478b329/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a></li>
+          </ul>
         </div>
-        <div class="workspace-wrap" aria-label="Illustration of a futuristic developer workspace">
-          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-          <div class="workspace-glow"></div>
-          <div class="workspace-card">
-            <div class="window-bar"><span></span><span></span><span></span><small>neural_workspace / live</small></div>
-            <div class="workspace-body">
-              <div class="code-lines"><i>01</i><i>02</i><i>03</i><i>04</i><i>05</i><i>06</i></div>
-              <div class="code-content"><p><b>const</b> <span>future</span> = {</p><p class="indent">curiosity: <em>true</em>,</p><p class="indent">learning: <em>∞</em>,</p><p class="indent">impact: <em>"human"</em></p><p>};</p><div class="cursor"></div></div>
+        <div class="hero-visual">
+          <div class="workspace" id="workspace" aria-hidden="true">
+            <canvas class="workspace-canvas" id="workspace-canvas"></canvas>
+            <div class="workspace-fallback" aria-hidden="true">
+              <div class="ws-window"><i></i><i></i><i></i><small>neural_workspace / live</small></div>
+              <div class="ws-body"><p><b>const</b> <span>future</span> = {</p><p class="indent">curiosity: <em>true</em>,</p><p class="indent">learning: <em>&#8734;</em>,</p><p class="indent">impact: <em>"human"</em></p><p>};</p><div class="ws-cursor"></div></div>
+              <div class="ws-footer"><span class="ws-pulse"></span> model thinking <strong>&#9679; &#9679; &#9679;</strong></div>
             </div>
-            <div class="workspace-footer"><span class="pulse-ring"></span> model thinking <strong>● ● ●</strong></div>
+            <div class="ws-node node-a"><span>&#10022;</span><small>LLM</small></div>
+            <div class="ws-node node-b"><span>&#8633;</span><small>RAG</small></div>
+            <div class="ws-node node-c"><span>&#9672;</span><small>AGENTS</small></div>
           </div>
-          <div class="float-node node-a"><span>✦</span><small>LLM</small></div>
-          <div class="float-node node-b"><span>⌁</span><small>RAG</small></div>
-          <div class="float-node node-c"><span>◈</span><small>AGENTS</small></div>
-          <div class="connect-line line-a"></div><div class="connect-line line-b"></div>
         </div>
       </section>
 
       <div class="ticker" aria-label="Areas of interest">
-        <div class="ticker-track"><span>GENERATIVE AI</span><b>✦</b><span>LLM APPLICATIONS</span><b>✦</b><span>AI AGENTS</span><b>✦</b><span>CONTINUOUS LEARNING</span><b>✦</b><span>GENERATIVE AI</span><b>✦</b><span>LLM APPLICATIONS</span></div>
+        <div class="ticker-track">
+          <span>GENERATIVE AI</span><b>&#10022;</b><span>LLM APPLICATIONS</span><b>&#10022;</b><span>RAG</span><b>&#10022;</b><span>AI AGENTS</span><b>&#10022;</b><span>CONTINUOUS LEARNING</span><b>&#10022;</b>
+          <span>GENERATIVE AI</span><b>&#10022;</b><span>LLM APPLICATIONS</span><b>&#10022;</b><span>RAG</span><b>&#10022;</b><span>AI AGENTS</span><b>&#10022;</b><span>CONTINUOUS LEARNING</span><b>&#10022;</b>
+        </div>
       </div>
 
-      <section id="about" class="content-section section-wrap split-section">
-        <div class="section-label"><span>01</span><span>About me</span></div>
-        <div class="about-content">
-          <h2>Building a foundation<br />for what’s <em>next.</em></h2>
-          <p class="lead">I’m a B.Tech Computer Science & Engineering student at Nalla Narasimha Reddy Group of Institutions, with a clear direction: become a thoughtful GenAI Engineer.</p>
-          <p>I enjoy understanding how emerging technology works, learning quickly, and turning ideas into practical tools. My approach is grounded in curiosity, honest progress, and solving meaningful problems — one experiment at a time.</p>
-          <div class="about-facts"><div><strong>7.27</strong><span>Current CGPA</span></div><div><strong>2027</strong><span>Expected graduation</span></div><div><strong>∞</strong><span>Things to learn</span></div></div>
+      <section id="work" class="section section-wrap" data-reveal>
+        <div class="section-head">
+          <div class="section-label"><span>01</span><span>Selected work</span></div>
+          <h2 class="section-title">Ideas into <em>impact.</em></h2>
+          <p class="section-note">Selected work and project concepts. Details are limited to what is currently confirmed — by building useful things.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-card-art exam-art" aria-hidden="true"><span>01</span><div class="art art-exam"><div class="art-screen"><i class="art-bar"></i><i class="art-chart"></i><i class="art-row"></i><i class="art-row short"></i></div></div></div>
+            <div class="project-card-content">
+              <p class="project-card-meta"><span>AI / Learning</span><span>Project details to confirm</span></p>
+              <h3>AI Exam Preparation</h3>
+              <p>An exam-focused learning project bringing syllabus and study resources together with AI assistance and quizzes.</p>
+              <div class="project-scope"><span>Syllabus &amp; resources</span><span>AI assistance</span><span>Quizzes</span></div>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-card-art diet-art" aria-hidden="true"><span>03</span><div class="art art-diet"></div></div>
+            <div class="project-card-content">
+              <p class="project-card-meta"><span>AI / Wellness</span><span>Details to confirm</span></p>
+              <h3>AI Smart Diet Planner</h3>
+              <p>A project focused on diet planning.</p>
+              <div class="project-scope"><span>Diet planning</span></div>
+            </div>
+          </article>
+          <article class="project-card"><div class="project-card-art email-art" aria-hidden="true"><span>04</span><div class="art"><div class="email-art-icon">@</div></div></div><div class="project-card-content"><p class="project-card-meta"><span>GenAI / Productivity</span><span>Details to confirm</span></p><h3>AI Email Assistant</h3><p>Portfolio entry for email retrieval, summaries, and periodic overviews. Integrations and implementation status are unconfirmed.</p><div class="project-scope"><span>Email retrieval</span><span>Summaries</span><span>Overview</span></div></div></article>
+          <article class="project-card"><div class="project-card-art safe-art" aria-hidden="true"><span>05</span><div class="art"><div class="safe-art-icon">S</div></div></div><div class="project-card-content"><p class="project-card-meta"><span>Web / Product concept</span><span>Progress to confirm</span></p><h3>SafeSip</h3><p>A project concept. Product requirements, implemented features, technology stack, and development status are not confirmed.</p><div class="project-scope"><span>Details forthcoming</span></div></div></article>
+        </div>
+        <p class="projects-footnote">Project roles, technology stacks, and additional implementation details are not listed unless confirmed.</p>
+      </section>
+
+      <section id="services" class="section section-wrap" data-reveal>
+        <div class="section-head"><div class="section-label"><span>02</span><span>Areas of focus</span></div><h2 class="section-title">What I’m learning <em>to build.</em></h2><p class="section-note">Areas of interest and development, not established professional services.</p></div>
+        <div class="service-grid">
+          <article class="service-card"><span>01 / AI</span><h3>AI application development</h3><p>Exploring practical applications that use AI to make everyday workflows more useful.</p></article>
+          <article class="service-card"><span>02 / GenAI</span><h3>Generative AI</h3><p>Learning how LLMs can support focused user experiences.</p></article>
+          <article class="service-card"><span>03 / Web</span><h3>Web applications</h3><p>Building a foundation in interface design and application development.</p></article>
+          <article class="service-card"><span>04 / Agents</span><h3>AI agents</h3><p>Exploring agent patterns and retrieval as areas of study.</p></article>
         </div>
       </section>
 
-      <section id="skills" class="content-section skills-section">
+      <section id="about" class="section section-wrap" data-reveal>
+        <div class="section-head">
+          <div class="section-label"><span>02</span><span>About me</span></div>
+          <h2 class="section-title">Building a foundation<br />for what’s <em>next.</em></h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-copy">
+            <p class="lead">I’m a B.Tech Computer Science &amp; Engineering student at Nalla Narasimha Reddy Group of Institutions, with a clear direction: become a thoughtful GenAI Engineer.</p>
+            <p>I enjoy understanding how emerging technology works, learning quickly, and turning ideas into practical tools. My approach is grounded in curiosity, honest progress, and solving meaningful problems — one experiment at a time.</p>
+            <p>When I’m not studying or building, I’m reading about new models, testing small ideas, and looking for the next problem worth unpacking.</p>
+          </div>
+          <aside class="about-side">
+
+            <div class="fact"><strong>2027</strong><span>Expected graduation</span></div>
+            <div class="fact"><strong>GenAI</strong><span>Career direction</span></div>
+          </aside>
+        </div>
+      </section>
+
+      <section id="skills" class="section" data-reveal>
         <div class="section-wrap">
-          <div class="section-label"><span>02</span><span>Toolbox</span></div>
-          <div class="section-heading"><h2>Learning in <em>public.</em></h2><p>Technologies I’m actively building with — represented honestly, at the level I know them today.</p></div>
-          <div class="skills-grid">
-            <div class="skill-card skill-featured"><div class="skill-icon">Py</div><div><h3>Python</h3><p>My primary language for exploring data, machine learning, and AI applications.</p></div><span class="level level-beginner">Beginner</span></div>
-            <div class="skill-card"><div class="skill-icon cyan">⌬</div><h3>LLMs & GenAI</h3><span class="level level-beginner">Beginner</span></div>
-            <div class="skill-card"><div class="skill-icon orange">↗</div><h3>AI APIs</h3><span class="level level-familiar">Familiar</span></div>
-            <div class="skill-card"><div class="skill-icon purple">⌁</div><h3>RAG</h3><span class="level level-beginner">Beginner</span></div>
-            <div class="skill-card"><div class="skill-icon green">▦</div><h3>Vector Databases</h3><span class="level level-beginner">Beginner</span></div>
-            <div class="skill-card"><div class="skill-icon yellow">✦</div><h3>AI Agents</h3><span class="level level-beginner">Beginner</span></div>
-            <div class="skill-card skill-langchain"><div class="skill-icon">⛓</div><h3>LangChain</h3><span class="level level-intermediate">Intermediate</span></div>
-            <div class="skill-card"><div class="skill-icon cyan">◎</div><h3>Machine Learning</h3><span class="level level-familiar">Familiar</span></div>
-            <div class="skill-card"><div class="skill-icon orange">⌘</div><h3>Git & GitHub</h3><span class="level level-familiar">Familiar</span></div>
+          <div class="section-head">
+            <div class="section-label"><span>03</span><span>Toolbox</span></div>
+            <h2 class="section-title">Learning in <em>public.</em></h2>
+            <p class="section-note">Technologies I’m actively building with — represented honestly, at the level I know them today.</p>
+          </div>
+          <div class="skill-groups">
+            <div class="skill-group">
+              <h3 class="skill-group-title">Generative AI &amp; LLMs</h3>
+              <ul class="skill-pills">
+                <li class="pill pill-l1"><span class="pill-name">Python</span></li>
+                <li class="pill pill-l1"><span class="pill-name">LLMs &amp; GenAI</span></li>
+                <li class="pill pill-l2"><span class="pill-name">AI APIs</span></li>
+              </ul>
+            </div>
+            <div class="skill-group">
+              <h3 class="skill-group-title">RAG &amp; Retrieval</h3>
+              <ul class="skill-pills">
+                <li class="pill pill-l1"><span class="pill-name">RAG</span></li>
+                <li class="pill pill-l1"><span class="pill-name">Vector Databases</span></li>
+              </ul>
+            </div>
+            <div class="skill-group">
+              <h3 class="skill-group-title">AI Agents &amp; ML</h3>
+              <ul class="skill-pills">
+                <li class="pill pill-l1"><span class="pill-name">AI Agents</span></li>
+                <li class="pill pill-l3"><span class="pill-name">LangChain</span></li>
+                <li class="pill pill-l2"><span class="pill-name">Machine Learning</span></li>
+              </ul>
+            </div>
+            <div class="skill-group">
+              <h3 class="skill-group-title">Developer Tools</h3>
+              <ul class="skill-pills">
+                <li class="pill pill-l2"><span class="pill-name">Git &amp; GitHub</span></li>
+              </ul>
+            </div>
           </div>
         </div>
       </section>
 
-      <section id="projects" class="content-section section-wrap">
-        <div class="section-label"><span>03</span><span>Selected work</span></div>
-        <div class="section-heading projects-heading"><div><h2>Ideas into <em>impact.</em></h2></div><p>Three completed projects that reflect how I like to learn: by building useful things.</p></div>
-        <div class="projects-list">
-          <article class="project-card project-primary"><div class="project-visual visual-exam"><span class="visual-tag">AI / LEARNING</span><div class="exam-screen"><div class="mini-top"></div><div class="mini-chart"></div><div class="mini-row"></div><div class="mini-row short"></div></div><span class="visual-number">01</span></div><div class="project-info"><div class="project-topline"><span>Completed</span><span>01 / 03</span></div><h3>AI Exam Preparation</h3><p>An exam-oriented learning companion bringing syllabus, resources, AI assistance, and quizzes into one focused experience.</p><a href="#contact" class="text-link">Discuss the project <span>↗</span></a></div></article>
-          <article class="project-card"><div class="project-visual visual-bus"><span class="visual-tag">PRODUCT / WEB</span><div class="bus-shape"><div class="bus-window"></div><div class="bus-wheel one"></div><div class="bus-wheel two"></div></div><span class="visual-number">02</span></div><div class="project-info"><div class="project-topline"><span>Completed</span><span>02 / 03</span></div><h3>Bus Booking System</h3><p>A travel booking flow for browsing buses, selecting seats, entering passenger details, and confirming a booking.</p><a href="#contact" class="text-link">Discuss the project <span>↗</span></a></div></article>
-          <article class="project-card"><div class="project-visual visual-diet"><span class="visual-tag">AI / WELLNESS</span><div class="diet-orb">◒</div><div class="diet-ring"></div><span class="visual-number">03</span></div><div class="project-info"><div class="project-topline"><span>Completed</span><span>03 / 03</span></div><h3>AI Smart Diet Planner</h3><p>A diet-planning application designed to make personal food planning feel more considered and approachable.</p><a href="#contact" class="text-link">Discuss the project <span>↗</span></a></div></article>
+      <section id="experience" class="section section-wrap" data-reveal>
+        <div class="section-head"><div class="section-label"><span>05</span><span>Experience &amp; learning</span></div><h2 class="section-title">Progress, <em>in context.</em></h2><p class="section-note">Programs below are reported, not independently verified. Selections and completion are labeled separately.</p></div>
+        <div class="experience-grid">
+          <article class="experience-card"><p class="project-card-meta"><span>Internship</span><span>Reported completed · certificate unverified</span></p><h3>Python Full Stack Developer Virtual Internship</h3><p>EduSkills Academy / AICTE. Dates and certificate are not yet available.</p></article>
+          <article class="experience-card"><p class="project-card-meta"><span>Internship</span><span>Reported completed · certificate unverified</span></p><h3>Quantum Computing Internship</h3><p>EduSkills Academy. Dates and certificate are not yet available.</p></article>
+          <article class="experience-card"><p class="project-card-meta"><span>Internship</span><span>Selection reported · completion not established</span></p><h3>Generative AI, Deep Learning and LLM Virtual Internship</h3><p>AICTE–EduSkills. Participation is reported as a selection only.</p></article>
+          <article class="experience-card"><p class="project-card-meta"><span>Certification</span><span>To verify</span></p><h3>AI Tools Workshop</h3><p>Be10x. Listed on LinkedIn; certificate evidence is pending.</p></article>
+          <article class="experience-card"><p class="project-card-meta"><span>Course</span><span>To verify</span></p><h3>Introduction to Large Language Models</h3><p>Google Cloud / Simplilearn SkillUp. Course completion was mentioned; certificate evidence is pending.</p></article>
+          <article class="experience-card"><p class="project-card-meta"><span>Hackathon</span><span>Participation reported</span></p><h3>HackWithHyderabad 3.0</h3><p>Reported 8-hour hackathon by Hack With India and Devnovate at Microsoft Office, Hyderabad.</p></article>
+        </div>
+        <div class="education-card"><p class="project-card-meta"><span>Education</span><span>Expected 2027</span></p><h3>B.Tech, Computer Science and Engineering</h3><p>Nalla Narasimha Reddy Group of Institutions</p></div>
+      </section>
+
+      <section id="contact" class="section contact" data-reveal>
+        <div class="section-wrap">
+          <div class="contact-inner">
+            <div class="section-label"><span>04</span><span>Contact</span></div>
+            <h2 class="section-title contact-title">Let’s build something<br /><em>intelligent.</em></h2>
+            <p class="section-note">I’m always open to learning from interesting problems and meeting people who are building the future.</p>
+            <ul class="contact-links">
+              <li><a class="contact-card" href="mailto:nagendramude031@gmail.com"><span>Gmail</span><strong>nagendramude031@gmail.com</strong><span class="contact-arrow" aria-hidden="true">↗</span></a></li>
+              <li><a class="contact-card" href="https://github.com/nagendramad" target="_blank" rel="noopener noreferrer"><span>GitHub</span><strong>github.com/nagendramad</strong><span class="contact-arrow" aria-hidden="true">↗</span></a></li>
+              <li><a class="contact-card" href="https://www.linkedin.com/in/nagendra-mude-74478b329/" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><strong>linkedin.com/in/nagendra-mude-74478b329</strong><span class="contact-arrow" aria-hidden="true">↗</span></a></li>
+            </ul>
+            <form class="contact-form" id="contact-form">
+              <h3>Send a message</h3><p class="form-note">Your email app opens with a draft addressed to me. This website does not send the message.</p>
+              <label>Full name<input name="name" autocomplete="name" required maxlength="100" /></label>
+              <label>Email address<input name="email" type="email" autocomplete="email" required maxlength="254" /></label>
+              <label>Subject<input name="subject" required maxlength="140" /></label>
+              <label>Message<textarea name="message" rows="5" required maxlength="4000"></textarea></label>
+              <button class="button button-primary" type="submit">Prepare email <span aria-hidden="true">↗</span></button><p class="form-status" id="contact-status" role="status" aria-live="polite"></p>
+            </form>
+            <div class="assistant" id="assistant">
+              <div><p class="section-label"><span>AI</span><span>Portfolio assistant</span></p><h3>Ask about my portfolio.</h3><p class="form-note">A local portfolio helper using only information on this page. No external AI service is connected.</p></div>
+              <div class="assistant-prompts"><button type="button">What projects are featured?</button><button type="button">Where did you study?</button><button type="button">How can I contact you?</button></div>
+              <form id="assistant-form"><label class="sr-only" for="assistant-question">Ask a portfolio question</label><input id="assistant-question" autocomplete="off" placeholder="Ask a question…" required /><button class="button button-primary" type="submit">Ask</button></form>
+              <p class="assistant-answer" id="assistant-answer" role="status" aria-live="polite">Try one of the suggested questions.</p>
+            </div>
+          </div>
         </div>
       </section>
-
-      <section id="journey" class="content-section journey-section">
-        <div class="section-wrap"><div class="section-label"><span>04</span><span>My direction</span></div><div class="journey-grid"><div><h2>Stay curious.<br /><em>Keep building.</em></h2><p>There is always another model to understand, another problem to unpack, and another small experiment worth shipping.</p></div><div class="journey-steps"><div class="journey-step"><span>01</span><div><strong>Explore</strong><p>Learn the fundamentals behind emerging AI systems.</p></div></div><div class="journey-step active"><span>02</span><div><strong>Build</strong><p>Turn knowledge into practical, human-centered applications.</p></div></div><div class="journey-step"><span>03</span><div><strong>Grow</strong><p>Collaborate, contribute, and create useful impact.</p></div></div></div></div></div>
-      </section>
-
-      <section class="content-section section-wrap education-section"><div class="section-label"><span>05</span><span>Education</span></div><div class="education-card"><div class="edu-icon">NR</div><div><p class="eyebrow">B.Tech · Computer Science & Engineering</p><h2>Nalla Narasimha Reddy Group of Institutions</h2><p>Integrated Campus</p></div><div class="edu-year"><strong>2027</strong><span>Expected graduation</span></div></div></section>
-
-      <section id="contact" class="contact-section"><div class="section-wrap contact-inner"><div class="contact-kicker">Have a challenge in mind? <span>✦</span></div><h2>Let’s build something<br /><em>intelligent.</em></h2><p>I’m always open to learning from interesting problems and meeting people who are building the future.</p><div class="contact-links"><a class="contact-card" href="mailto:nagendramude031@gmail.com"><span>Gmail</span><strong>nagendramude031@gmail.com</strong></a><a class="contact-card" href="tel:+919573597811"><span>Phone</span><strong>+91 95735 97811</strong></a><a class="contact-card" href="https://github.com/nagendramad" target="_blank" rel="noopener noreferrer"><span>GitHub</span><strong>github.com/nagendramad</strong></a><a class="contact-card" href="https://www.linkedin.com/in/nagendra-mude-74478b329/" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><strong>nagendra-mude-74478b329</strong></a></div></div></section>
     </main>
-    <footer class="footer section-wrap"><a class="brand" href="#top"><span class="brand-mark">MN</span><span>M. Nagendra Naik</span></a><span>Designed & built with curiosity.</span><span>© 2026</span></footer>
-    <script src="script.js"></script>
+
+    <dialog class="project-dialog" id="project-dialog" aria-labelledby="project-dialog-title">
+      <button class="dialog-close" type="button" aria-label="Close project details">×</button>
+      <p class="section-label"><span>PROJECT</span><span>Details</span></p>
+      <h2 id="project-dialog-title"></h2>
+      <p id="project-dialog-description"></p>
+      <div id="project-dialog-tags" class="project-scope"></div>
+      <p class="form-note">Repository, demo, screenshots, and implementation specifics will be added when confirmed.</p>
+    </dialog>
+
+    <footer class="footer section-wrap">
+      <a class="brand" href="#top"><span class="brand-mark">MN</span><span class="brand-text">M. Nagendra Naik</span></a>
+      <span class="footer-note">Designed &amp; built with curiosity.</span>
+      <span class="footer-copy">© 2026</span>
+    </footer>
+    <script src="script.js" defer></script>
   </body>
 </html>

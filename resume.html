@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Résumé — M Nagendra Naik, GenAI Engineer and B.Tech CSE student." />
+    <meta name="theme-color" content="#071426" />
+    <title>Résumé — M Nagendra Naik | GenAI Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Manrope:wght@400;500;600;700;800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      .resume {
+        padding: 48px 0 72px;
+      }
+
+      .resume-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-bottom: 40px;
+      }
+
+      .resume-sheet {
+        border: 1px solid var(--line);
+        border-radius: var(--radius-lg);
+        background: var(--paper);
+        box-shadow: var(--shadow-md);
+        padding: clamp(28px, 4vw, 56px);
+      }
+
+      .resume-head {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 20px;
+        padding-bottom: 28px;
+        border-bottom: 2px solid var(--wine);
+        margin-bottom: 32px;
+      }
+
+      .resume-name {
+        font-family: var(--serif);
+        font-size: clamp(34px, 4vw, 50px);
+        font-weight: 460;
+        line-height: 1.05;
+      }
+
+      .resume-role {
+        font: 500 12px/1 var(--mono);
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        color: var(--wine);
+        margin-top: 12px;
+      }
+
+      .resume-contacts {
+        display: grid;
+        gap: 6px;
+        font-size: 13.5px;
+        color: var(--ink-soft);
+        align-content: center;
+      }
+
+      .resume-contacts a:hover {
+        color: var(--wine);
+      }
+
+      .resume-block {
+        margin-bottom: 32px;
+      }
+
+      .resume-block-title {
+        font: 500 11.5px/1 var(--mono);
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        color: var(--ink-mute);
+        margin-bottom: 18px;
+        padding-bottom: 10px;
+        border-bottom: 1px solid var(--line-soft);
+      }
+
+      .resume-entry {
+        display: grid;
+        gap: 4px;
+        margin-bottom: 18px;
+      }
+
+      .resume-entry-head {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 8px;
+        align-items: baseline;
+      }
+
+      .resume-entry-head h3 {
+        font-size: 19px;
+        font-weight: 500;
+      }
+
+      .resume-entry-head span {
+        font: 500 11.5px/1 var(--mono);
+        color: var(--wine);
+        letter-spacing: 0.06em;
+        white-space: nowrap;
+      }
+
+      .resume-entry p {
+        color: var(--ink-soft);
+        font-size: 15px;
+      }
+
+      .resume-entry ul {
+        display: grid;
+        gap: 5px;
+        margin-top: 6px;
+      }
+
+      .resume-entry li {
+        position: relative;
+        padding-left: 18px;
+        font-size: 14.5px;
+        color: var(--ink-soft);
+      }
+
+      .resume-entry li::before {
+        content: "—";
+        position: absolute;
+        left: 0;
+        color: var(--wine);
+      }
+
+      .resume-chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 9px;
+      }
+
+      .resume-chip {
+        padding: 7px 13px;
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        background: var(--ivory);
+        font-size: 13px;
+        font-weight: 600;
+      }
+
+      @media print {
+        .site-header,
+        .resume-actions,
+        .footer {
+          display: none;
+        }
+
+        body {
+          background: #fff;
+        }
+
+        .resume-sheet {
+          border: 0;
+          box-shadow: none;
+          padding: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Back to portfolio">
+        <span class="brand-mark">MN</span>
+        <span class="brand-text">M. Nagendra Naik</span>
+      </a>
+      <nav class="nav" aria-label="Portfolio navigation">
+        <a href="index.html#work">Work</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="main" class="section-wrap resume">
+      <div class="resume-actions">
+        <button class="button button-primary" type="button" id="print-resume">Download / print résumé <span aria-hidden="true">↘</span></button>
+        <a class="button button-ghost" href="index.html#work">Back to portfolio <span aria-hidden="true">↗</span></a>
+      </div>
+
+      <article class="resume-sheet">
+        <div class="resume-head">
+          <div>
+            <h1 class="resume-name">M Nagendra Naik</h1>
+            <p class="resume-role">GenAI Engineer · B.Tech CSE, Class of 2027</p>
+          </div>
+          <div class="resume-contacts">
+            <a href="mailto:nagendramude031@gmail.com">nagendramude031@gmail.com</a>
+            
+            <a href="https://github.com/nagendramad" target="_blank" rel="noopener noreferrer">github.com/nagendramad</a>
+            <a href="https://www.linkedin.com/in/nagendra-mude-74478b329/" target="_blank" rel="noopener noreferrer">linkedin.com/in/nagendra-mude-74478b329</a>
+          </div>
+        </div>
+
+        <section class="resume-block">
+          <h2 class="resume-block-title">Profile</h2>
+          <p class="resume-entry">Computer Science &amp; Engineering student focused on Generative AI, LLM applications, and AI agents. Curious, quick to learn, and grounded in building practical tools. Graduation expected in 2027.</p>
+        </section>
+
+        <section class="resume-block">
+          <h2 class="resume-block-title">Education</h2>
+          <div class="resume-entry">
+            <div class="resume-entry-head">
+              <h3>Nalla Narasimha Reddy Group of Institutions</h3>
+              <span>2023 — 2027 (expected)</span>
+            </div>
+            <p>B.Tech · Computer Science &amp; Engineering — Integrated Campus</p>
+            
+          </div>
+        </section>
+
+        <section class="resume-block">
+          <h2 class="resume-block-title">Projects</h2>
+          <div class="resume-entry"><div class="resume-entry-head"><h3>AI Exam Preparation</h3><span>Details to confirm</span></div><p>Examination preparation project described as combining study resources, AI assistance, and quizzes. Supported exams and implementation specifics are not yet confirmed.</p></div>
+          <div class="resume-entry"><div class="resume-entry-head"><h3>AI Smart Diet Planner</h3><span>Details to confirm</span></div><p>A project focused on diet planning. Features and implementation details are not yet confirmed.</p></div>
+          <div class="resume-entry"><div class="resume-entry-head"><h3>AI Email Assistant</h3><span>Details to confirm</span></div><p>Portfolio entry for email retrieval, summaries, and periodic overviews. Integrations and implementation status are unconfirmed.</p></div>
+          <div class="resume-entry"><div class="resume-entry-head"><h3>SafeSip</h3><span>Progress to confirm</span></div><p>Product concept; requirements, implemented features, and development status are not yet confirmed.</p></div>
+        </section>
+        <section class="resume-block">
+          <h2 class="resume-block-title">Technical skills</h2>
+          <div class="resume-chips"><span class="resume-chip">Python</span><span class="resume-chip">LLMs &amp; GenAI</span><span class="resume-chip">AI APIs</span><span class="resume-chip">RAG</span><span class="resume-chip">Vector Databases</span><span class="resume-chip">AI Agents</span><span class="resume-chip">LangChain</span><span class="resume-chip">Machine Learning</span><span class="resume-chip">Git &amp; GitHub</span></div>
+        </section>
+
+      </article>
+    </main>
+
+    <footer class="footer section-wrap">
+      <span>Designed &amp; built with curiosity.</span>
+      <span class="footer-note">© 2026</span>
+    </footer>
+
+    <script>
+      document.getElementById("print-resume")?.addEventListener("click", () => window.print());
+    </script>
+  </body>
+</html>
